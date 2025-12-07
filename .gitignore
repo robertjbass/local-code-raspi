@@ -1,0 +1,22 @@
+# Aider
+.aider*
+
+# OpenCode (if used)
+.opencode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
